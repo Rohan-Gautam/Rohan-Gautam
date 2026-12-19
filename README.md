@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Rohan+%F0%9F%91%8B;Java+Backend+Developer;Spring+Boot+%7C+PostgreSQL+%7C+Redis;Building+scalable+e-commerce+systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Rohan+%F0%9F%91%8B;Software+Developer+%40+Globinfosec;Backend+%7C+Enterprise+Applications;Java+%7C+Spring+Boot+%7C+SQL" alt="Typing SVG" />
 
 <table>
 <tr>
@@ -9,21 +9,21 @@
 <img src="./ascii-portrait.svg" alt="Rohan Gautam" width="360" />
 
 </td>
-
 <td width="50%">
 
 ### 👨‍💻 Rohan Gautam
 
-**Java Backend Developer**
+**Software Developer @ Globinfosec**
 
 🎓 **B.Tech CSE**  
 VIT Bhopal University  
 **CGPA: 8.62 / 10**  
 Graduated **September 2026**
 
-💼 **6 Months Java Backend Work Experience**  
-GEOCO India
-  
+💼 **Software Developer  — Globinfosec**  
+September 2026 – Present  
+Previously: Java Backend Developer Intern at GEOCO India
+
 ### 🛠️ Tech Stack
 
 ![Java](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -47,14 +47,14 @@ GEOCO India
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-
 🧩 **300+ LeetCode Problems**  
 🏆 **Oracle Certified Java SE 17 Developer**
-
 
 </td>
 </tr>
 </table>
+
+</div>
 
 <br>
 
@@ -62,7 +62,7 @@ GEOCO India
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Rohan-Gautam&color=2F81F7&style=for-the-badge&label=PROFILE+VIEWS)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohan-gautam-b33695250)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cli-portfolio.rohangautam.app)
+[![TaskSketch](https://img.shields.io/badge/TaskSketch-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tasksketch.rohangautam.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:582004rohangautam@gmail.com)
 
 </div>
@@ -71,15 +71,19 @@ GEOCO India
 
 ### 🚀 About Me
 
-* 💼 **6 months of professional experience as a Java Backend Developer Intern at GEOCO India** — engineered a modular Spring Boot e-commerce backend with **60+ REST endpoints** covering authentication, catalog, cart, checkout, orders, payments, support, and admin workflows
-* 🔐 Hands-on experience with **Spring Security, JWT, OAuth 2.0, RBAC**, Redis-backed caching and idempotency, Razorpay payment integration, and API rate limiting in production
-* 🚀 Built and deployed independent backend projects — **Task Sketch** and **Split Wiser** — using Spring Boot, PostgreSQL, Docker, JWT/OAuth 2.0, and AWS EC2
-* 🎓 **B.Tech CSE Graduate from Vellore Institute of Technology** with a **CGPA of 8.62/10**, graduated September 2026
-* 🌱 **Oracle Certified Professional: Java SE 17 Developer** | IBM SQL Certified | NPTEL Cloud Computing Certified
-* 🧩 **300+ LeetCode problems solved** | 156 Medium | 56 Hard | Contest Rating: 1477
-* 🎯 Actively seeking **Java Backend / Software Engineer roles (0–1 YOE)**, with a focus on building scalable backend systems
+* 💼 **Software Developer at Globinfosec (Sep 2026 – Present)** — working on enterprise application modernization, Java 8 to Java 21 migration, Apache Tomcat 10.1 and Jakarta EE compatibility.
+* 🛡️ Developing and maintaining Java applications using JSP, Servlets, REST, SOAP and LDAP/eDirectory integrations; implementing TLS 1.3 support and resolving production application issues.
+* 🐧 Automating software deployment and configuration on RHEL using Bash scripting, with independent deployment responsibilities and direct client interaction.
+* 💼 Previously, at **GEOCO India (Jan – Jul 2026)**, independently engineered a modular Spring Boot e-commerce backend with **60+ REST endpoints** covering authentication, catalog, cart, checkout, orders, payments and admin workflows.
+* 🔐 Implemented **Spring Security, JWT, OAuth 2.0, RBAC**, Razorpay payment integration, Redis-backed idempotency and API rate limiting; reduced API latency from **250–300 ms to 150–200 ms** through Redis caching.
+* 🚀 Built and deployed independent backend projects — **Task Sketch** and **Split Wiser** — using Spring Boot, PostgreSQL, Docker and AWS EC2.
+* 🎓 **B.Tech CSE, VIT Bhopal University** — **8.62/10 CGPA**, graduated September 2026.
+* 🏆 **Oracle Certified Professional: Java SE 17 Developer** | IBM SQL Certified | NPTEL Cloud Computing Certified
+* 🧩 **300+ LeetCode problems solved** using Java
+* 🎯 Interested in software engineering, system design, reliable backend systems and application architecture.
 
 ---
+
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -88,11 +92,6 @@ GEOCO India
 
 ![Java 17/21](https://img.shields.io/badge/Java_17%2F21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🌱 Backend & Java
 
@@ -103,6 +102,9 @@ GEOCO India
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![Jakarta Validation](https://img.shields.io/badge/Jakarta_Validation-ED8B00?style=for-the-badge&logo=jakarta&logoColor=white)
 ![Lombok](https://img.shields.io/badge/Lombok-BC4521?style=for-the-badge&logo=lombok&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Servlets](https://img.shields.io/badge/Servlets-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-ED8B00?style=for-the-badge)
 
 ### 🔐 Security & APIs
 
@@ -113,6 +115,9 @@ GEOCO India
 ![RBAC](https://img.shields.io/badge/RBAC-6A1B9A?style=for-the-badge)
 ![BCrypt](https://img.shields.io/badge/BCrypt-333333?style=for-the-badge)
 ![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![SOAP](https://img.shields.io/badge/SOAP-02569B?style=for-the-badge)
+![LDAP](https://img.shields.io/badge/LDAP-6A1B9A?style=for-the-badge)
+![TLS 1.3](https://img.shields.io/badge/TLS_1.3-2F81F7?style=for-the-badge)
 
 ### 🗄️ Databases & Caching
 
@@ -146,6 +151,11 @@ GEOCO India
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 </div>
 
@@ -155,7 +165,9 @@ GEOCO India
 
 <div align="center">
 
-<img height="165" src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/github-stats.svg" alt="GitHub Stats" /> <img height="165" src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/top-langs.svg" alt="Top Languages" />
+<img height="165" src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/github-stats.svg" alt="GitHub Stats" />
+
+<img height="165" src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/top-langs.svg" alt="Top Languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohan-Gautam&theme=tokyonight&hide_border=true" />
 
@@ -173,15 +185,7 @@ GEOCO India
 
 <div align="center">
 
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/activity-graph.svg"
-  width="100%"
-  alt="GitHub Activity Graph"
-/>
-
-</div>
+<img src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/activity-graph.svg" width="100%" alt="GitHub Activity Graph" />
 
 </div>
 
@@ -201,9 +205,7 @@ GEOCO India
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/github-contribution-grid-snake-dark.svg"
-     alt="snake animation"
-     width="100%" />
+<img src="https://raw.githubusercontent.com/Rohan-Gautam/Rohan-Gautam/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%" />
 
 </div>
 
@@ -224,11 +226,6 @@ GEOCO India
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohan-gautam-b33695250)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:582004rohangautam@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cli-portfolio.rohangautam.app)
+[![TaskSketch](https://img.shields.io/badge/TaskSketch-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tasksketch.rohangautam.app/)
 
 </div>
-
-<!---
-Rohan-Gautam/Rohan-Gautam is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
